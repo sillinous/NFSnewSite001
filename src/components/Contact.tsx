@@ -48,10 +48,22 @@ export const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-xl mb-1 tracking-tight">Visit Facility</h4>
-                  <p className="text-white/50 font-light group-hover:text-white/80 transition-colors duration-300 max-w-[250px]">
+                  <p className="text-white/50 font-light group-hover:text-white/80 transition-colors duration-300 max-w-[250px] mb-6">
                     575 N Brush College Rd<br/>
                     Decatur, IL 62521
                   </p>
+                  <div className="w-full h-48 rounded-2xl overflow-hidden border border-white/10 opacity-70 group-hover:opacity-100 transition-opacity duration-500">
+                    <iframe 
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3056.402506660707!2d-88.9169145233664!3d39.84271819438061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8874b1c70e9a5c5b%3A0x8b3e8b8b8b8b8b8b!2s575%20N%20Brush%20College%20Rd%2C%20Decatur%2C%20IL%2062521!5e0!3m2!1sen!2sus!4v1709312345678!5m2!1sen!2sus" 
+                      width="100%" 
+                      height="100%" 
+                      style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) grayscale(20%)' }} 
+                      allowFullScreen 
+                      loading="lazy" 
+                      referrerPolicy="no-referrer-when-downgrade"
+                      title="National Foodworks Services Location"
+                    ></iframe>
+                  </div>
                 </div>
               </div>
             </div>
